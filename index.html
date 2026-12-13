@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Metadatos básicos y adaptación automática al tema del navegador. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portafolio profesional de Jeshua: IT y desarrollo web." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#eef3ed" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1912" media="(prefers-color-scheme: dark)" />
+    <title>Jeshua | Portafolio</title>
+
+    <!-- Hoja de estilos principal. -->
+    <!-- CDN seguro de Devicon para los logos oficiales actuales. -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <noscript>
+      <style>.reveal { opacity: 1; transform: none; }</style>
+    </noscript>
+  </head>
+
+  <body>
+    <!-- Enlace de accesibilidad para saltar directamente al contenido principal. -->
+    <a class="skip-link" href="#inicio">Ir al contenido</a>
+
+    <!-- Cabecera compacta con efecto traslúcido y navegación entre las tres secciones. -->
+    <header class="site-header">
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="brand" href="#inicio" aria-label="Ir a Inicio">Jeshua</a>
+
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <span class="sr-only">Abrir menú</span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link active" href="#inicio">Inicio</a>
+          <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+          <a class="nav-link" href="#habilidades">Habilidades</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Sección 1: presentación principal y terminal Python interactiva. -->
+      <section class="hero section-observe" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Bienvenido/a</p>
+          <h1 id="hero-title">Innovemos juntos.</h1>
+
+        </div>
+
+        <!-- Terminal visual: el código Python se escribe dinámicamente mediante JavaScript. -->
+        <div class="python-terminal" aria-label="Terminal Python">
+          <div class="terminal-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="terminal-title">notname.py</span>
+          </div>
+
+          <div class="terminal-screen" aria-live="polite">
+            <pre><code id="terminal-code"></code><span class="terminal-caret" aria-hidden="true"></span></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección 2: presentación profesional sin elementos redundantes. -->
+      <section class="section section-observe" id="sobre-mi" aria-labelledby="about-title">
+        <p class="eyebrow">Sobre mí</p>
+        <div class="section-content">
+          <h2 id="about-title">Técnico y desarrollador freelance</h2>
+          <p>
+            Me interesa entender cómo funcionan las cosas y convertir problemas técnicos
+            en soluciones simples y funcionales.
+          </p>
+        </div>
+      </section>
+
+      <!-- Sección 3: habilidades divididas en categorías independientes. -->
+      <section class="section section-observe" id="habilidades" aria-labelledby="skills-title">
+        <p class="eyebrow">Habilidades</p>
+
+        <div class="skills-grid">
+          <!-- Primera categoría: contiene las tecnologías solicitadas. -->
+          <article class="skill-group">
+            <div class="skill-group-heading">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5 2 12l6 7M16 5l6 7-6 7M14 3l-4 18" />
+              </svg>
+              <h2 id="skills-title">Desarrollo Web</h2>
+            </div>
+
+            <div class="web-areas">
+              <div class="web-area">
+                <h3>Frontend</h3>
+                <div class="skill-items">
+                  <div class="skill-logo" role="group" aria-label="HTML">
+                    <span class="skill-name">HTML</span>
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="Logo oficial de HTML" />
+                  </div>
+                  <div class="skill-logo" role="group" aria-label="CSS">
+                    <span class="skill-name">CSS</span>
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="Logo oficial de CSS" />
+                  </div>
+                  <div class="skill-logo" role="group" aria-label="JavaScript">
+                    <span class="skill-name">JavaScript</span>
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="Logo oficial de JavaScript" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="web-area">
+                <h3>Backend</h3>
+                <div class="skill-items">
+                  <div class="skill-logo" role="group" aria-label="Python">
+                    <span class="skill-name">Python</span>
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Logo oficial de Python" />
+                  </div>
+                  <div class="skill-logo" role="group" aria-label="Node.js">
+                    <span class="skill-name">Node.js</span>
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Logo oficial de Node.js" />
+                  </div>
+                  <div class="skill-logo" role="group" aria-label="SQL">
+                    <span class="skill-name">SQL</span>
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="Logo oficial de SQL" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Otras categorías reservadas para configuración futura. -->
+          <article class="skill-group skill-placeholder">
+            <div class="skill-group-heading">
+              <span class="placeholder-icon" aria-hidden="true">02</span>
+              <h3>En proceso...</h3>
+            </div>
+          </article>
+
+          <article class="skill-group skill-placeholder">
+            <div class="skill-group-heading">
+              <span class="placeholder-icon" aria-hidden="true">03</span>
+              <h3>En proceso...</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie mínimo con identidad y año dinámico. -->
+    <footer>
+      <a class="brand" href="#inicio">Jeshua</a>
+      <p>© <span id="year"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
