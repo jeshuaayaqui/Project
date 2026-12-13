@@ -14,18 +14,20 @@ navLinks?.querySelectorAll("a").forEach((link) => {
   });
 });
 
-// ===== Terminal Python: escribe el perfil de forma automática =====
+// ===== Terminal Python: escribe y borra cada frase dentro de print() =====
 const terminalCode = document.querySelector("#terminal-code");
 
 const terminalPhrases = [
-  "Hola, soy Jeshua",
-  "Desarrollo soluciones",
-  "IT y desarrollo web"
+  "Una idea, una vision.",
+  "Si puedes imaginarlo, puedes programarlo.",
+  "El limite fue hecho para romperse.",
+  "Feliz ultimo mes del año!"
 ];
 let terminalPhraseIndex = 0;
 let terminalPhraseLength = 0;
 let terminalDeleting = false;
 
+// Escribe o elimina un carácter por ciclo sin alterar el texto ni el diseño.
 function cyclePythonPrint() {
   if (!terminalCode) return;
   const phrase = terminalPhrases[terminalPhraseIndex];
@@ -90,7 +92,7 @@ if ("IntersectionObserver" in window) {
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   window.setTimeout(cyclePythonPrint, 350);
 } else if (terminalCode) {
-  terminalCode.textContent = 'print("Hola, soy Jeshua")';
+  terminalCode.textContent = 'print("Una idea, una vision.")';
 }
 
 const year = document.querySelector("#year");
